@@ -10,9 +10,11 @@ event_date: '2026-12-15T17:00:00-06:00'
 ---
 
 
-The BASE team, in partnership with [TechBirmingham](https://techbirmingham.com/), [Techstars](https://www.techstars.com/accelerators/birmingham), and other [Birmingham](https://www.facebook.com/groups/289353921405063/) Tech groups, is putting on the Birmingham Tech winter.bash.  This is a casual get-together for founders, developers, tech professionals, and anyone looking to get more connected in Birmingham.   Food and drinks will be present, and possibly some giveaways.
+The BASE team, in partnership with [TechBirmingham](https://techbirmingham.com/), [Techstars](https://www.techstars.com/accelerators/birmingham), [BHM .Net](https://www.facebook.com/groups/289353921405063/), and [Techs and the City](https://techsandthecity.org), is putting on the Birmingham Tech winter.bash.  This is a casual get-together for founders, developers, tech professionals, and anyone looking to get more connected in Birmingham.   Food and drinks will be present, and possibly some giveaways.
 
-The event is being held in the Techstars space at innovation depot on December 15 at 5pm.
+The event is being held in the Techstars space at Innovation Depot on December 15 starting at 5pm.
+
+Thank you to our sponsors [Digital Motion Event Services](https://www.digitalmotionevents.com), [DEPLOY](https://www.deployalloy.com), and [Sparkhound](https://www.sparkhound.com).
 
 Everyone is welcome, but [please RSVP here](https://partiful.com/e/kVVvXx9xABqYnYCiCC22) so we can plan accordingly.
 

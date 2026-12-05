@@ -14,7 +14,7 @@ The BASE team, in partnership with [TechBirmingham](https://techbirmingham.com/)
 
 The event is being held in the Techstars space at Innovation Depot on December 15 starting at 5pm.
 
-Thank you to our sponsors [Digital Motion Event Services](https://www.digitalmotionevents.com), [DEPLOY](https://www.deployalloy.com), and [Sparkhound](https://www.sparkhound.com).
+Thank you to our sponsors [Digital Motion Event Services](https://www.digitalmotionevents.com), [DEPLOY](https://www.deployalloy.com), [Sparkhound](https://www.sparkhound.com) and [KEYSYS](https://www.keysys.io)
 
 Everyone is welcome, but [please RSVP here](https://partiful.com/e/kVVvXx9xABqYnYCiCC22) so we can plan accordingly.
 

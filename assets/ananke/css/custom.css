@@ -1,0 +1,173 @@
+/* Donation options component */
+.donate-section {
+  width: min(80vw, 68rem);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-block: 1.25rem;
+  padding: 1.15rem 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.donate-section *,
+.donate-section *::before,
+.donate-section *::after {
+  box-sizing: border-box;
+}
+
+.donate-intro {
+  margin-block: 0 0.85rem;
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.donate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 34rem) {
+  .donate-section {
+    width: 100%;
+    left: auto;
+    transform: none;
+    padding: 1rem;
+  }
+
+  .donate-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.donate-grid li {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  min-width: 0;
+}
+
+.nested-links .donate-btn,
+.donate-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  width: 100%;
+  min-block-size: 3rem;
+  padding: 0.65rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: background-color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
+}
+
+.nested-links .donate-btn:hover,
+.donate-btn:hover {
+  color: #ffffff;
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.12);
+}
+
+.nested-links .donate-btn:active,
+.donate-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.nested-links .donate-btn:focus-visible,
+.donate-btn:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 3px;
+}
+
+.donate-btn-header {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+}
+
+.donate-btn-icon {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.donate-btn-subtext {
+  font-size: 0.75rem;
+  font-weight: 400;
+  opacity: 0.92;
+}
+
+/* Brand accents (all >= 5.5:1 contrast with white text) */
+.nested-links .donate-btn--paypal,
+.donate-btn--paypal {
+  background-color: #003087;
+}
+
+.nested-links .donate-btn--paypal:hover,
+.donate-btn--paypal:hover {
+  background-color: #00215e;
+}
+
+.nested-links .donate-btn--venmo,
+.donate-btn--venmo {
+  background-color: #0068b5;
+}
+
+.nested-links .donate-btn--venmo:hover,
+.donate-btn--venmo:hover {
+  background-color: #00518e;
+}
+
+.nested-links .donate-btn--bank,
+.donate-btn--bank {
+  background-color: #146c43;
+}
+
+.nested-links .donate-btn--bank:hover,
+.donate-btn--bank:hover {
+  background-color: #0f5132;
+}
+
+.donate-note {
+  margin-block: 0.75rem 0;
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nested-links .donate-btn,
+  .donate-btn {
+    transition: none;
+  }
+
+  .nested-links .donate-btn:hover,
+  .donate-btn:hover {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .donate-btn {
+    border: 2px solid ButtonText;
+  }
+}
